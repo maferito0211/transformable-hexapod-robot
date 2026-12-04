@@ -2,6 +2,9 @@
 
 A six-legged walking robot that transforms from a **spider** into a **scorpion** by deploying a tail from beneath its body. First-year Mechatronics Engineering project at Universidad Internacional del Ecuador (UIDE), developed between September and December 2019.
 
+<img width="1032" height="774" alt="robot_final_version" src="https://github.com/user-attachments/assets/81753df1-c262-4c38-ad55-13f352d33cf9" />
+
+
 ## Overview
 
 - **Two functional states:** walks as a spider; extends a tail to take the shape of a scorpion.
@@ -11,6 +14,9 @@ A six-legged walking robot that transforms from a **spider** into a **scorpion**
 - **Gait:** alternating tripod, so three legs always form a stable support triangle.
 - **Control:** USC-32 servo controller with a wireless PS2 gamepad.
 - **Structure:** 3D printed in PLA.
+
+<img width="877" height="726" alt="robot_render" src="https://github.com/user-attachments/assets/526ea976-2de5-49ed-a9e1-262254e0d8a3" />
+
 
 ## Documents
 
